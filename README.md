@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NEXTPATH — The AI Career Intelligence System
 ### Your Future. Decoded.
 
@@ -72,3 +73,7 @@ gcloud run deploy nextpath \
 ```
 
 *Never commit `.env` or real API keys to version control.*
+=======
+# careeros
+AI-powered CareerOS platform
+>>>>>>> f7a85423262b08df5202c7fd204d45532da3394e
